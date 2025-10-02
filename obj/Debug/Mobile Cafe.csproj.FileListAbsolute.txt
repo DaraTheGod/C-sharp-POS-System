@@ -1,0 +1,32 @@
+D:\C#\Mobile Cafe\bin\Debug\Mobile Cafe.exe.config
+D:\C#\Mobile Cafe\bin\Debug\Mobile Cafe.exe
+D:\C#\Mobile Cafe\bin\Debug\Mobile Cafe.pdb
+D:\C#\Mobile Cafe\bin\Debug\Guna.UI2.dll
+D:\C#\Mobile Cafe\bin\Debug\ReaLTaiizor.dll
+D:\C#\Mobile Cafe\bin\Debug\ReaLTaiizor.xml
+D:\C#\Mobile Cafe\obj\Debug\Mobile Cafe.csproj.AssemblyReference.cache
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.GetStart.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Properties.Resources.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile Cafe.csproj.GenerateResource.cache
+D:\C#\Mobile Cafe\obj\Debug\Mobile Cafe.csproj.CoreCompileInputs.cache
+D:\C#\Mobile Cafe\obj\Debug\Mobile Cafe.csproj.CopyComplete
+D:\C#\Mobile Cafe\obj\Debug\Mobile Cafe.exe
+D:\C#\Mobile Cafe\obj\Debug\Mobile Cafe.pdb
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.LoginForm.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.SignupForm.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.AdminDashboard.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.CustomerDashboard.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Analytics_and_Reports.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Dashboard_Overview.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Home.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Content_Management.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Custom_Modules.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.System_Management.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.User_Management.resources
+D:\C#\Mobile Cafe\bin\Debug\GumroadLicensing.dll
+D:\C#\Mobile Cafe\bin\Debug\NavigationMenu.dll
+D:\C#\Mobile Cafe\bin\Debug\Newtonsoft.Json.dll
+D:\C#\Mobile Cafe\bin\Debug\Newtonsoft.Json.xml
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Product_Load.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Products.resources
+D:\C#\Mobile Cafe\obj\Debug\Mobile_Cafe.Cart.resources
